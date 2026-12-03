@@ -1,0 +1,2 @@
+name,region,city,waste_type,mass_t,sulfides_present,mineralogy,is_synthetic,measured_at,source_name,source_type,ph,fe_mg_kg,cu_mg_kg,zn_mg_kg,pb_mg_kg,cd_mg_kg,as_mg_kg,sulfide_sulfur_pct,moisture_pct
+DEMO · Импортный объект A,Карагандинская область,Караганда,Флотационные хвосты,250000,yes,pyrite;chalcopyrite,true,2025-07-01,DEMO DATA — пример импорта,demo,3.9,52000,800,1100,450,6,90,2.5,12

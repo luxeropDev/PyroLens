@@ -1,0 +1,372 @@
+{
+  "_notice": "DEMO / SYNTHETIC DATA. Все объекты, координаты и значения вымышлены.",
+  "sites": [
+    {
+      "key": "ridder",
+      "name": "DEMO · Хвостохранилище «Риддер-С1»",
+      "region": "Восточно-Казахстанская область",
+      "city": "Риддер",
+      "latitude": 50.37,
+      "longitude": 83.47,
+      "waste_type": "Флотационные хвосты",
+      "mass_t": 2400000,
+      "sulfides_present": "yes",
+      "mineralogy": [
+        "pyrite",
+        "sphalerite",
+        "galena",
+        "chalcopyrite",
+        "silicates"
+      ],
+      "description": "SYNTHETIC. Условный объект с полиметаллическим профилем.",
+      "analyses": [
+        {
+          "measured_at": "2025-04-15",
+          "ph": 3.4,
+          "fe_mg_kg": 98000,
+          "cu_mg_kg": 1450,
+          "zn_mg_kg": 7900,
+          "pb_mg_kg": 3900,
+          "cd_mg_kg": 31,
+          "as_mg_kg": 420,
+          "sulfide_sulfur_pct": 6.8,
+          "moisture_pct": 16,
+          "data_confidence": "low"
+        },
+        {
+          "measured_at": "2025-10-02",
+          "ph": 3.1,
+          "fe_mg_kg": 102000,
+          "cu_mg_kg": 1380,
+          "zn_mg_kg": 8200,
+          "pb_mg_kg": 4100,
+          "cd_mg_kg": 34,
+          "as_mg_kg": 455,
+          "sulfide_sulfur_pct": 6.4,
+          "moisture_pct": 15,
+          "data_confidence": "medium",
+          "concentration_rsd_pct": 8
+        }
+      ]
+    },
+    {
+      "key": "uk",
+      "name": "DEMO · Отвал металлургических кеков «УК-2»",
+      "region": "Восточно-Казахстанская область",
+      "city": "Усть-Каменогорск",
+      "latitude": 49.99,
+      "longitude": 82.7,
+      "waste_type": "Металлургические кеки",
+      "mass_t": 680000,
+      "sulfides_present": "unknown",
+      "mineralogy": [],
+      "description": "SYNTHETIC. Минералогия намеренно не задана для демонстрации ограничений модели.",
+      "analyses": [
+        {
+          "measured_at": "2025-03-20",
+          "ph": 5.6,
+          "fe_mg_kg": 132000,
+          "cu_mg_kg": 2100,
+          "zn_mg_kg": 14800,
+          "pb_mg_kg": 6200,
+          "cd_mg_kg": 88,
+          "as_mg_kg": 690,
+          "moisture_pct": 22,
+          "data_confidence": "low"
+        },
+        {
+          "measured_at": "2025-09-18",
+          "ph": 5.4,
+          "fe_mg_kg": 128000,
+          "cu_mg_kg": 2250,
+          "zn_mg_kg": 15300,
+          "pb_mg_kg": 5900,
+          "cd_mg_kg": 92,
+          "as_mg_kg": 710,
+          "moisture_pct": 21,
+          "data_confidence": "low"
+        }
+      ]
+    },
+    {
+      "key": "balkhash",
+      "name": "DEMO · Хвостохранилище «Балхаш-М»",
+      "region": "Карагандинская область",
+      "city": "Балхаш",
+      "latitude": 46.9,
+      "longitude": 75.12,
+      "waste_type": "Флотационные хвосты",
+      "mass_t": 15500000,
+      "sulfides_present": "yes",
+      "mineralogy": [
+        "pyrite",
+        "chalcopyrite",
+        "chalcocite",
+        "carbonates",
+        "silicates"
+      ],
+      "description": "SYNTHETIC. Медный профиль с карбонатами.",
+      "analyses": [
+        {
+          "measured_at": "2025-05-11",
+          "ph": 7.4,
+          "fe_mg_kg": 41000,
+          "cu_mg_kg": 1250,
+          "zn_mg_kg": 310,
+          "pb_mg_kg": 160,
+          "cd_mg_kg": 2.4,
+          "as_mg_kg": 58,
+          "sulfide_sulfur_pct": 1.9,
+          "moisture_pct": 9,
+          "data_confidence": "low"
+        },
+        {
+          "measured_at": "2025-11-07",
+          "ph": 7.2,
+          "fe_mg_kg": 43000,
+          "cu_mg_kg": 1320,
+          "zn_mg_kg": 335,
+          "pb_mg_kg": 175,
+          "cd_mg_kg": 2.7,
+          "as_mg_kg": 63,
+          "sulfide_sulfur_pct": 1.8,
+          "moisture_pct": 10,
+          "data_confidence": "low"
+        }
+      ]
+    },
+    {
+      "key": "zhez",
+      "name": "DEMO · Отвал вскрышных пород «Жезказган-В3»",
+      "region": "Улытауская область",
+      "city": "Жезказган",
+      "latitude": 47.83,
+      "longitude": 67.62,
+      "waste_type": "Забалансовые руды",
+      "mass_t": 8200000,
+      "sulfides_present": "yes",
+      "mineralogy": [
+        "chalcocite",
+        "covellite",
+        "iron_oxides",
+        "silicates"
+      ],
+      "description": "SYNTHETIC. Профиль вторичных сульфидов меди.",
+      "analyses": [
+        {
+          "measured_at": "2025-06-03",
+          "ph": 2.8,
+          "fe_mg_kg": 36000,
+          "cu_mg_kg": 3600,
+          "zn_mg_kg": 190,
+          "pb_mg_kg": 95,
+          "cd_mg_kg": 1.1,
+          "as_mg_kg": 24,
+          "sulfide_sulfur_pct": 2.4,
+          "moisture_pct": 4,
+          "data_confidence": "medium",
+          "concentration_rsd_pct": 6
+        },
+        {
+          "measured_at": "2025-10-21",
+          "ph": 2.6,
+          "fe_mg_kg": 38500,
+          "cu_mg_kg": 3450,
+          "zn_mg_kg": 205,
+          "pb_mg_kg": 102,
+          "cd_mg_kg": 1.3,
+          "as_mg_kg": 27,
+          "sulfide_sulfur_pct": 2.2,
+          "moisture_pct": 5,
+          "data_confidence": "medium",
+          "concentration_rsd_pct": 6
+        }
+      ]
+    },
+    {
+      "key": "karaganda",
+      "name": "DEMO · Породный отвал «Караганда-П»",
+      "region": "Карагандинская область",
+      "city": "Караганда",
+      "latitude": 49.78,
+      "longitude": 73.17,
+      "waste_type": "Вскрышные породы",
+      "mass_t": 5100000,
+      "sulfides_present": "no",
+      "mineralogy": [
+        "silicates",
+        "carbonates"
+      ],
+      "description": "SYNTHETIC. Условный объект с содержаниями вблизи геохимического фона.",
+      "analyses": [
+        {
+          "measured_at": "2025-04-28",
+          "ph": 7.8,
+          "fe_mg_kg": 31000,
+          "cu_mg_kg": 31,
+          "zn_mg_kg": 74,
+          "pb_mg_kg": 19,
+          "cd_mg_kg": 0.12,
+          "as_mg_kg": 5.6,
+          "sulfide_sulfur_pct": 0,
+          "moisture_pct": 7,
+          "data_confidence": "low"
+        },
+        {
+          "measured_at": "2025-09-30",
+          "ph": 7.9,
+          "fe_mg_kg": 29500,
+          "cu_mg_kg": 29,
+          "zn_mg_kg": 70,
+          "pb_mg_kg": 18,
+          "cd_mg_kg": 0.11,
+          "as_mg_kg": 5.1,
+          "sulfide_sulfur_pct": 0,
+          "moisture_pct": 6,
+          "data_confidence": "low"
+        }
+      ]
+    },
+    {
+      "key": "unknown",
+      "name": "DEMO · Участок «Риддер-Н» (неполные данные)",
+      "region": "Восточно-Казахстанская область",
+      "city": "Риддер",
+      "latitude": 50.3,
+      "longitude": 83.58,
+      "waste_type": "Смешанные техногенные отходы",
+      "mass_t": 120000,
+      "sulfides_present": "unknown",
+      "mineralogy": [],
+      "description": "SYNTHETIC. Неполный анализ для демонстрации статуса «недостаточно данных».",
+      "analyses": [
+        {
+          "measured_at": "2025-08-12",
+          "ph": 6.1,
+          "data_confidence": "unknown"
+        }
+      ]
+    }
+  ],
+  "simulations": [
+    {
+      "site": "ridder",
+      "title": "DEMO · Риддер-С1: широкий сценарный диапазон, 180 сут",
+      "days_ago": 41,
+      "input": {
+        "duration_days": 180,
+        "recovery_efficiency": {
+          "low": 0.4,
+          "high": 0.7,
+          "source": "DEMO: условное предположение, не измерение"
+        },
+        "myco": {
+          "labile_fraction": {
+            "low": 0.05,
+            "high": 0.2,
+            "source": "DEMO: условное предположение, не измерение"
+          },
+          "immobilized_fraction": {
+            "low": 0.1,
+            "high": 0.4,
+            "source": "DEMO: условное предположение, не измерение"
+          }
+        }
+      }
+    },
+    {
+      "site": "balkhash",
+      "title": "DEMO · Балхаш-М: медленная кинетика, 365 сут",
+      "days_ago": 33,
+      "input": {
+        "duration_days": 365,
+        "kinetics": {
+          "mode": "illustrative",
+          "illustrative_set": "slow"
+        },
+        "recovery_efficiency": {
+          "low": 0.4,
+          "high": 0.7,
+          "source": "DEMO: условное предположение, не измерение"
+        }
+      }
+    },
+    {
+      "site": "zhez",
+      "title": "DEMO · Жезказган-В3: вторичные сульфиды, 120 сут",
+      "days_ago": 22,
+      "input": {
+        "duration_days": 120,
+        "concentration_rsd_pct": 6,
+        "mass_rsd_pct": 10,
+        "kinetics": {
+          "mode": "illustrative",
+          "illustrative_set": "moderate"
+        },
+        "recovery_efficiency": {
+          "low": 0.4,
+          "high": 0.7,
+          "source": "DEMO: условное предположение, не измерение"
+        }
+      }
+    },
+    {
+      "site": "uk",
+      "title": "DEMO · УК-2: расчёт без минералогии",
+      "days_ago": 12,
+      "input": {
+        "duration_days": 180,
+        "myco": {
+          "labile_fraction": {
+            "low": 0.05,
+            "high": 0.2,
+            "source": "DEMO: условное предположение, не измерение"
+          },
+          "immobilized_fraction": {
+            "low": 0.1,
+            "high": 0.4,
+            "source": "DEMO: условное предположение, не измерение"
+          }
+        }
+      }
+    },
+    {
+      "site": "karaganda",
+      "title": "DEMO · Караганда-П: контроль без сульфидов",
+      "days_ago": 7,
+      "input": {
+        "duration_days": 180
+      }
+    },
+    {
+      "site": "ridder",
+      "title": "DEMO · Риддер-С1: продолжительный сценарий, 540 сут",
+      "days_ago": 2,
+      "input": {
+        "duration_days": 540,
+        "recovery_efficiency": {
+          "low": 0.4,
+          "high": 0.7,
+          "source": "DEMO: условное предположение, не измерение"
+        },
+        "myco": {
+          "labile_fraction": {
+            "low": 0.05,
+            "high": 0.2,
+            "source": "DEMO: условное предположение, не измерение"
+          },
+          "immobilized_fraction": {
+            "low": 0.1,
+            "high": 0.4,
+            "source": "DEMO: условное предположение, не измерение"
+          }
+        },
+        "unaccounted_fraction": {
+          "low": 0.02,
+          "high": 0.1,
+          "source": "DEMO: условное предположение, не измерение"
+        }
+      }
+    }
+  ]
+}

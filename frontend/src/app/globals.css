@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b1220;
+  --surface: #111c2e;
+  --card: #172338;
+  --raised: #1d2c46;
+  --line: #25344f;
+  --line-strong: #374a6c;
+  --fg: #e8eef5;
+  --muted: #94a3b8;
+  --accent: #39bfa0;
+  --accent-fg: #06201a;
+  --info: #69a9e8;
+  --ok: #3fc07a;
+  --warn: #e5b13a;
+  --danger: #ef6b6b;
+  --s1: #4f8fd0;
+  --s2: #b98320;
+  --s3: #1f9e85;
+  --s4: #9a7fe0;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg: #f3f6f9;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --raised: #eef2f7;
+  --line: #dbe3ec;
+  --line-strong: #bccadb;
+  --fg: #111c2e;
+  --muted: #566579;
+  --accent: #0f7a65;
+  --accent-fg: #ffffff;
+  --info: #1f62a8;
+  --ok: #1c7c48;
+  --warn: #8d6200;
+  --danger: #c03636;
+  --s1: #2a6fb5;
+  --s2: #a96f00;
+  --s3: #13866f;
+  --s4: #8a5cc4;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-info: var(--info);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Noto Sans", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", "DejaVu Sans Mono", monospace;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--info);
+  outline-offset: 2px;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.field {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--fg);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.875rem;
+  transition: border-color 0.15s;
+}
+.field:hover { border-color: var(--info); }
+.field:disabled { opacity: 0.6; }
+.field[aria-invalid="true"] { border-color: var(--danger); }
+.field::placeholder { color: var(--muted); opacity: 0.7; }
+
+table.data { width: 100%; border-collapse: collapse; font-size: 0.8125rem; }
+table.data th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--line-strong);
+  white-space: nowrap;
+}
+table.data td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.data tbody tr { transition: background-color 0.12s; }
+table.data tbody tr:hover { background: var(--raised); }
+
+.fade-in { animation: fade 0.25s ease-out; }
+@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+.recharts-wrapper svg text { fill: var(--muted) !important; font-size: 11px; }
+
+.leaflet-container { background: var(--surface); font-family: var(--font-sans); }
+:root:not([data-theme="light"]) .leaflet-tile { filter: invert(1) hue-rotate(190deg) brightness(0.85) contrast(0.85) saturate(0.5); }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--card); color: var(--fg); border: 1px solid var(--line-strong); }
+.leaflet-container a { color: var(--info); }
+.leaflet-control-attribution { background: var(--surface) !important; color: var(--muted); }
